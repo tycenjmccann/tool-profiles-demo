@@ -3,6 +3,21 @@
   --bg: #ffffff;
   --text: #1f2937;
   --surface: #f3f4f6;
+  --footer-text: #6b7280;
+  --footer-border: #e5e7eb;
+  --btn-toggle-bg: rgba(255, 255, 255, 0.2);
+  --btn-toggle-hover-bg: rgba(255, 255, 255, 0.35);
+}
+
+[data-theme="dark"] {
+  --primary: #3b82f6;
+  --bg: #0f172a;
+  --text: #e2e8f0;
+  --surface: #1e293b;
+  --footer-text: #94a3b8;
+  --footer-border: #334155;
+  --btn-toggle-bg: rgba(0, 0, 0, 0.25);
+  --btn-toggle-hover-bg: rgba(0, 0, 0, 0.4);
 }
 
 * {
@@ -63,6 +78,31 @@ section h2 {
 footer {
   text-align: center;
   padding: 2rem;
-  color: #6b7280;
-  border-top: 1px solid #e5e7eb;
+  color: var(--footer-text);
+  border-top: 1px solid var(--footer-border);
+}
+
+.dark-mode-toggle {
+  background: var(--btn-toggle-bg);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  color: white;
+  padding: 0.4rem 0.85rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: background 0.2s ease;
+  white-space: nowrap;
+}
+
+.dark-mode-toggle:hover {
+  background: var(--btn-toggle-hover-bg);
+}
+
+.dark-mode-toggle .toggle-icon {
+  font-size: 1rem;
+  line-height: 1;
 }
