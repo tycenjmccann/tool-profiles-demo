@@ -1,4 +1,5 @@
 // Simple app logic
+// Test comment added by Agentis E2E verification
 document.addEventListener('DOMContentLoaded', () => {
   console.log('Demo app loaded');
 
