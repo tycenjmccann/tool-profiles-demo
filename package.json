@@ -1,0 +1,25 @@
+{
+  "name": "tool-profiles-demo",
+  "version": "1.0.0",
+  "description": "A simple static website used to demonstrate **ABCA Dynamic Tool Profiles**.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tycenjmccann/tool-profiles-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tycenjmccann/tool-profiles-demo/issues"
+  },
+  "homepage": "https://github.com/tycenjmccann/tool-profiles-demo#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
